@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Report</title>
+    <link rel="stylesheet" href="css/miestilo.css" />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+  </head>
+
+  <body class="body_perfil">
+    <div class="report-card gold-card">
+      <div class="report-card-header">
+        <h2 class="report-card-title">Report</h2>
+        <a href="user-profile.html">
+          <button class="report-close-btn">✕</button>
+        </a>
+      </div>
+
+      <p class="report-subtitle">
+        <strong>Unethical or Suspicious Activity?</strong>
+      </p>
+      <p class="report-desc">
+        If you notice any dangerous activity or potential harm to others from
+        this company, please fill in this Report Form and submit it for review.
+      </p>
+
+      <button class="btn-report-form">Report Form</button>
+
+      <div class="report-form-area">
+        <textarea
+          class="report-textarea"
+          placeholder="Describe the issue..."
+        ></textarea>
+      </div>
+
+      <button class="btn-submit-report" onclick="submitReport()">Submit</button>
+    </div>
+
+    <div class="bottom-nav gold-nav">
+      <a href="eventtype.html">
+        <iconify-icon icon="mdi:event-add"></iconify-icon>
+      </a>
+      <a href="Chats.html">
+        <iconify-icon icon="tabler:messages"></iconify-icon>
+      </a>
+      <a href="FindFriends.html">
+        <iconify-icon icon="hugeicons:location-user-03"></iconify-icon>
+      </a>
+      <a href="#">
+        <iconify-icon icon="vaadin:search"></iconify-icon>
+      </a>
+    </div>
+
+    <script>
+      function submitReport() {
+        localStorage.setItem("companyReported", "true");
+        window.location.href = "company-profile.html";
+      }
+    </script>
+  </body>
+</html>

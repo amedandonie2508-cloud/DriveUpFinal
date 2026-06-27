@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Map Level</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+</head>
+
+<body class="home-body">
+
+<div class="map-container">
+     <div class="map-container">
+      <!-- Top UI -->
+      <div class="top-ui">
+        <div>
+        <a href="sidebar.html" class="menu-button">
+          <iconify-icon icon="mdi:menu"></iconify-icon>
+        </a>
+       </div>
+
+        <div class="blue-bar search-bar">
+          <a href="Search.html" class="search-bar">
+          <iconify-icon icon="vaadin:search"></iconify-icon>
+          </a> 
+        </div>
+
+        <div class="profile-section">
+          <a href="PerfilPropio.html" class="profile-button">
+            <iconify-icon icon="jam:user"></iconify-icon>
+          </a>
+        </div>
+     </div>
+
+<div class="event-create-wrapper">
+
+<div class="blue-bar event-header">
+Networking Event
+</div>
+
+<div class="event-card">
+
+<a href="home.html" class="event-close">✕</a>
+
+<label>Event Description</label>
+<label>Networking Event At act 1 Buisness center. Bring a friend</label>
+
+<label class="image-upload">
+
+<input type="file" hidden>
+</label>
+
+<div class="time-grid">
+    <label>Event Start</label>
+    <label class="blue-bar">16:20</label>
+
+    <label>Event End</label>
+    <label class="blue-bar">Mayo 11</label>
+
+    <label>Date</label>
+    <label class="blue-bar">Act 1 Beuismess center</label>
+</div>
+
+
+<button class="location-button">
+<img src="img/Drive-Up Level Icon.png">
+<a href="gotoevent.html">Go to event </a>
+</button>
+
+<button class="location-button">
+<img src="img/Drive-Up Level Icon.png">
+<a href="Eventsaved.html">Save Event</a>
+</button>
+</div>
+
+</div>
+
+<div class="nav-pointer"></div>
+
+
+
+<!-- Bottom Nav -->
+      <div class="blue-bar bottom-nav">
+        <a href="eventtype.html">
+          <iconify-icon icon="mdi:event-add"></iconify-icon>
+        </a>
+        <a href="Chats.html">
+          <iconify-icon icon="tabler:messages"></iconify-icon>
+        </a>
+        <a href="FindFriends.html">
+          <iconify-icon icon="hugeicons:location-user-03"></iconify-icon>
+        </a>
+        <a href="#">
+          <iconify-icon icon="vaadin:search"></iconify-icon>
+        </a>
+    </div>
+</div>
+<script>
+
+const fields = document.querySelectorAll('.required-field');
+const fab = document.getElementById('fab');
+
+function validateFields(){
+
+    let valid = true;
+
+    fields.forEach(field => {
+
+        if(field.type === "file") return;
+
+        if(field.value === "") valid = false;
+
+    });
+
+    fab.style.display = valid ? "flex" : "none";
+}
+
+fields.forEach(field => {
+
+    field.addEventListener("input", validateFields);
+    field.addEventListener("change", validateFields);
+
+});
+
+fab.addEventListener("click", () => {
+
+    location.href = "snackbar.html";
+
+});
+
+</script>
+
+</body>
+</html>

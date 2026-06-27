@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account</title>
+    <link rel="stylesheet" href="css/miestilo.css" />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+  </head>
+
+  <body class="body_perfil">
+
+    <div class="settings-title-box">
+      <h2 class="settings-title">ACCOUNT</h2>
+    </div>
+
+    <div class="settings-card">
+
+      <div class="field-group">
+        <label class="field-label">Email</label>
+        <input class="field-input" type="email" value="useremail@gmail.com" />
+      </div>
+
+      <div class="field-group">
+        <label class="field-label">Password</label>
+        <div style="position:relative">
+          <input class="field-input" type="password" id="passInput" value="1234567890" />
+          <button class="btn-show-pass" onclick="togglePass()">Show</button>
+        </div>
+      </div>
+
+      <button class="btn-settings-option btn-signout" onclick="window.location.href='acces.html'">Sign Out</button>
+
+      <a href="settings.html">
+        <button class="btn-back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5M12 5l-7 7 7 7"/>
+          </svg>
+        </button>
+      </a>
+
+    </div>
+
+    <div class="bottom-nav">
+      <a href="eventtype.html"><iconify-icon icon="mdi:event-add"></iconify-icon></a>
+      <a href="Chats.html"><iconify-icon icon="tabler:messages"></iconify-icon></a>
+      <a href="FindFriends.html"><iconify-icon icon="hugeicons:location-user-03"></iconify-icon></a>
+      <a href="Search.html"><iconify-icon icon="vaadin:search"></iconify-icon></a>
+    </div>
+
+    <script>
+      function togglePass() {
+        const input = document.getElementById('passInput');
+        const btn = document.querySelector('.btn-show-pass');
+        if (input.type === 'password') {
+          input.type = 'text';
+          btn.textContent = 'Hide';
+        } else {
+          input.type = 'password';
+          btn.textContent = 'Show';
+        }
+      }
+    </script>
+
+  </body>
+</html>
